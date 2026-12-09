@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+nltk
+scikit-learn
+pandas
+numpy
