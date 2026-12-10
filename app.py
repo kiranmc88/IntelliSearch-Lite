@@ -242,12 +242,12 @@ def render_sidebar() -> None:
         st.subheader("Pipeline Architecture")
         st.markdown(
             """
-            1. **PDF Extraction** (`PyMuPDF`) — ✅ Active
-            2. **Text Preprocessing** (`NLTK`) — ✅ Active
-            3. **TF-IDF Vectorization** (`Scikit-learn`) — ✅ Active
-            4. **Cosine Similarity Ranking** (`NumPy` / `Scikit-learn`) — ✅ Active
-            5. **Snippet Extraction** (`Page References`) — ✅ Active
-            6. **Refinement & Evaluation** (`Precision@K`, `Recall@K`, `MRR`) — ✅ Active
+            1. **PDF Extraction** (`PyMuPDF`)
+            2. **Text Preprocessing** (`NLTK)
+            3. **TF-IDF Vectorization** (`Scikit-learn`)
+            4. **Cosine Similarity Ranking** (`NumPy` / `Scikit-learn`)
+            5. **Snippet Extraction** (`Page References`)
+            6. **Refinement & Evaluation** (`Precision@K`, `Recall@K`, `MRR`)
             """
         )
 
